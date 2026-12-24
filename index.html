@@ -22,10 +22,11 @@
 <body>
 
 <h1>Empress — Privacy Policy</h1>
-<p class="sub">Garmin Connect IQ watch face · last updated 25 September 2026</p>
+<p class="sub">Garmin Connect IQ watch face · last updated 24 December 2026</p>
 
 <h2>Short version</h2>
-<p>Empress does not collect, store or transmit any personal data. Your heart rate,
+<p>Empress's own code does not collect, store or transmit any personal data (for the KiezelPay unlock check, see
+"Network use"). Your heart rate,
 steps, Body Battery and every other reading stay on your watch.</p>
 
 <h2>What the watch face reads</h2>
@@ -46,19 +47,27 @@ it draws, and only to display it on screen:</p>
 <p>Empress makes exactly one kind of network request: a background check with
 <a href="https://www.kiezelpay.com/">KiezelPay</a>, the third-party payment service that
 handles the trial and one-time unlock, to ask whether this watch has been unlocked.
-That request contains only the identifiers KiezelPay needs for licensing. It contains no
-health, fitness, location or personal data.</p>
+That request contains what KiezelPay needs for licensing, such as an identifier for this watch, the
+watch's model and the product. It contains no
+health, fitness or location data, and no name or contact details.</p>
+<p>The KiezelPay library also keeps the information it uses for this check in the watch face's storage on the
+watch: the trial and purchase status, the purchase code, the time the trial started and an identifier for this
+watch. This is how the watch remembers the trial and the purchase.</p>
 <p>Payment itself happens on KiezelPay's own website, in your phone's browser — not on
 the watch and not through this watch face. Card details are never seen by this app or
 by its developer. KiezelPay's privacy policy governs that transaction.</p>
 
 <h2>Third parties</h2>
-<p>There is no analytics, no advertising, no tracking and no data sharing of any kind.</p>
+<p>Apart from the KiezelPay trial and purchase check described above, there is no analytics, no advertising,
+no tracking and no data sharing.</p>
 
 <h2>Permissions</h2>
 <p>The watch face requests <code>SensorHistory</code> (only used if you choose to show
-Body Battery in the optional data field), and <code>Background</code> +
-<code>Communications</code> (solely for the KiezelPay unlock check described above).</p>
+Body Battery in the optional data field), <code>Background</code> +
+<code>Communications</code> (solely for the KiezelPay unlock check described above), and
+<code>ComplicationSubscriber</code> (shown in the Connect IQ store as "Read and display data from other apps").
+The last one is used only so that a long press on a subdial, the date or the data field opens Garmin's own detail
+screen for that item (for example steps or heart rate). Empress does not read, store or send any value through it.</p>
 
 <h2>Contact</h2>
 <p>Questions about this policy: <a href="mailto:yutti0726@gmail.com">yutti0726@gmail.com</a></p>
@@ -66,10 +75,10 @@ Body Battery in the optional data field), and <code>Background</code> +
 <hr>
 
 <h1>Empress — プライバシーポリシー</h1>
-<p class="sub">Garmin Connect IQ ウォッチフェイス · 最終更新 2026年9月25日</p>
+<p class="sub">Garmin Connect IQ ウォッチフェイス · 最終更新 2026年12月24日</p>
 
 <h2>要約</h2>
-<p>Empress は個人データを一切収集・保存・送信しません。心拍・歩数・ボディバッテリーなどの
+<p>Empress 自身のコードは、個人データを一切収集・保存・送信しません(KiezelPay による購入の確認は「通信について」をご覧ください)。心拍・歩数・ボディバッテリーなどの
 データは、すべて時計の中にとどまります。</p>
 
 <h2>ウォッチフェイスが読み取る情報</h2>
@@ -87,18 +96,20 @@ Body Battery in the optional data field), and <code>Background</code> +
 <p>Empress が行う通信は1種類だけです。試用と買い切りアンロックを扱う第三者決済サービス
 <a href="https://www.kiezelpay.com/">KiezelPay</a> のサーバーに対して、この時計が
 アンロック済みかどうかをバックグラウンドで確認する通信です。この通信にはライセンス確認に
-必要な識別子のみが含まれ、健康・運動・位置情報・個人データは一切含まれません。</p>
+必要な情報(この時計を見分けるための識別子・時計の機種・製品の番号など)が含まれます。健康・運動・位置情報や、氏名・連絡先は含まれません。</p>
+<p>KiezelPay のライブラリは、この確認に使う情報(試用と購入の状態、購入コード、試用を始めた時刻、この時計を見分けるための識別子)を、時計の中のウォッチフェイスの保存領域に保持します。この時計で試用と購入を覚えておくためです。</p>
 <p>購入手続き自体は、スマートフォンのブラウザ上にある KiezelPay のサイトで行われます。
 本アプリや開発者がカード情報を取得することはありません。決済に関しては KiezelPay の
 プライバシーポリシーが適用されます。</p>
 
 <h2>第三者提供</h2>
-<p>アクセス解析・広告・トラッキング・データの第三者提供は一切ありません。</p>
+<p>上記の KiezelPay による試用と購入の確認のほかに、アクセス解析・広告・トラッキング・データの第三者提供はありません。</p>
 
 <h2>権限</h2>
 <p>任意データ項目でボディバッテリーを選択した場合にのみ使用する <code>SensorHistory</code>、
 上記の KiezelPay アンロック確認のためだけに使用する <code>Background</code> と
-<code>Communications</code> を要求します。</p>
+<code>Communications</code>、<code>ComplicationSubscriber</code>(Connect IQ ストアでは「他のアプリのデータを読み取り、表示します」と表示されます)を要求します。
+<code>ComplicationSubscriber</code> は、サブダイヤル・日付・データ項目を長押ししたときに、その項目の Garmin 標準の詳細画面を開くためだけに使います。この権限で値を読み取ったり、保存したり、送信したりすることはありません。</p>
 
 <h2>お問い合わせ</h2>
 <p><a href="mailto:yutti0726@gmail.com">yutti0726@gmail.com</a></p>
