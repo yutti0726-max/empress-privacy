@@ -22,7 +22,7 @@
 <body>
 
 <h1>Empress — Privacy Policy</h1>
-<p class="sub">Garmin Connect IQ watch face · last updated 24 December 2026</p>
+<p class="sub">Garmin Connect IQ watch face · last updated 26 December 2026</p>
 
 <h2>Short version</h2>
 <p>Empress's own code does not collect, store or transmit any personal data (for the KiezelPay unlock check, see
@@ -38,8 +38,10 @@ it draws, and only to display it on screen:</p>
       astronomical service is contacted)</li>
   <li>Heart rate, steps with your daily step goal, and watch battery level, shown in the
       three subdials</li>
-  <li>One more value of your choice in the data field — calories by default, or floors
-      climbed, distance, Body Battery or notification count (the data field can be turned off)</li>
+  <li>One more value of your choice in the data field — calories by default, or heart rate, steps, floors
+      climbed, distance, Body Battery, the watch's battery level or battery days left, notification count,
+      altitude or temperature (the data field can be turned off). The temperature comes from the weather data
+      the watch already has; Empress does not request weather data itself and does not read the location in it</li>
 </ul>
 <p>None of this is written to a file, kept after the screen redraws, or sent anywhere.</p>
 
@@ -63,7 +65,8 @@ no tracking and no data sharing.</p>
 
 <h2>Permissions</h2>
 <p>The watch face requests <code>SensorHistory</code> (only used if you choose to show
-Body Battery in the optional data field), <code>Background</code> +
+Body Battery or altitude in the optional data field; the altitude is read from the sensor history only when the
+watch does not give the current altitude directly), <code>Background</code> +
 <code>Communications</code> (solely for the KiezelPay unlock check described above), and
 <code>ComplicationSubscriber</code> (shown in the Connect IQ store as "Read and display data from other apps").
 The last one is used only so that a long press on a subdial, the date or the data field opens Garmin's own detail
@@ -75,7 +78,7 @@ screen for that item (for example steps or heart rate). Empress does not read, s
 <hr>
 
 <h1>Empress — プライバシーポリシー</h1>
-<p class="sub">Garmin Connect IQ ウォッチフェイス · 最終更新 2026年12月24日</p>
+<p class="sub">Garmin Connect IQ ウォッチフェイス · 最終更新 2026年12月26日</p>
 
 <h2>要約</h2>
 <p>Empress 自身のコードは、個人データを一切収集・保存・送信しません(KiezelPay による購入の確認は「通信について」をご覧ください)。心拍・歩数・ボディバッテリーなどの
@@ -87,8 +90,9 @@ screen for that item (for example steps or heart rate). Empress does not read, s
   <li>時刻・日付 — 針、デジタル時刻と日付、ムーンフェイズ(月齢表示)の描画に使用します
       (月齢は日付から計算するのみで、位置情報や外部の天文サービスへの通信は行いません)</li>
   <li>心拍数・歩数と1日の歩数目標・時計のバッテリー残量 — 3つのサブダイヤルに表示します</li>
-  <li>データ項目で選んだ値1つ — 既定は消費カロリー。上った階数・距離・ボディバッテリー・
-      通知件数も選べます(データ項目はオフにもできます)</li>
+  <li>データ項目で選んだ値1つ — 既定は消費カロリー。心拍数・歩数・上った階数・距離・ボディバッテリー・
+      時計のバッテリーの残量や残り日数・通知件数・標高・気温も選べます(データ項目はオフにもできます)。
+      気温は、時計がすでに持っている天気のデータから読み取ります。Empress 自身が天気のデータを取りに行くことはなく、そのデータにある位置も読み取りません</li>
 </ul>
 <p>これらはファイルに保存されず、画面の再描画後に保持されることもなく、外部に送信されません。</p>
 
@@ -106,7 +110,7 @@ screen for that item (for example steps or heart rate). Empress does not read, s
 <p>上記の KiezelPay による試用と購入の確認のほかに、アクセス解析・広告・トラッキング・データの第三者提供はありません。</p>
 
 <h2>権限</h2>
-<p>任意データ項目でボディバッテリーを選択した場合にのみ使用する <code>SensorHistory</code>、
+<p>任意データ項目でボディバッテリーか標高を選択した場合にのみ使用する <code>SensorHistory</code>(標高は、時計が今の標高を直接返さないときだけセンサーの履歴から読み取ります)、
 上記の KiezelPay アンロック確認のためだけに使用する <code>Background</code> と
 <code>Communications</code>、<code>ComplicationSubscriber</code>(Connect IQ ストアでは「他のアプリのデータを読み取り、表示します」と表示されます)を要求します。
 <code>ComplicationSubscriber</code> は、サブダイヤル・日付・データ項目を長押ししたときに、その項目の Garmin 標準の詳細画面を開くためだけに使います。この権限で値を読み取ったり、保存したり、送信したりすることはありません。</p>
